@@ -251,18 +251,6 @@
     .stars { color: #75adff; letter-spacing: 5px; font-size: 1.15rem; margin-bottom: 9px; }
     .review-panel p { color: rgba(255,255,255,.72); margin-bottom: 0; }
 
-    .faq-list { max-width: 860px; margin: 0 auto; display: grid; gap: 12px; }
-    .faq-item { border: 1px solid var(--line); border-radius: 16px; background: var(--white); overflow: hidden; }
-    .faq-question {
-      width: 100%; padding: 20px 22px; border: 0; background: transparent; color: var(--ink);
-      display: flex; justify-content: space-between; align-items: center; gap: 20px; text-align: left;
-      font-weight: 850; cursor: pointer;
-    }
-    .faq-question span:last-child { font-size: 1.5rem; color: var(--green-700); transition: transform .25s ease; }
-    .faq-answer { max-height: 0; overflow: hidden; transition: max-height .3s ease; }
-    .faq-answer p { padding: 0 22px 21px; margin: 0; color: var(--muted); }
-    .faq-item.open .faq-answer { max-height: 1000px; }
-    .faq-item.open .faq-question span:last-child { transform: rotate(45deg); }
 
     .contact-wrap {
       position: relative; overflow: hidden; display: grid; grid-template-columns: .9fr 1.1fr; gap: 56px;
@@ -461,8 +449,6 @@
       .process-card { padding: 26px 22px; }
       .review-panel { padding: 28px 22px; }
       .review-panel .btn { width: 100%; }
-      .faq-question { padding: 18px; }
-      .faq-answer p { padding: 0 18px 18px; }
       .contact-wrap { padding: 28px 18px; border-radius: 22px; }
       .contact-form { padding: 18px; border-radius: 16px; }
       .contact-line { align-items: flex-start; }
@@ -1155,11 +1141,6 @@ transition:.3s;
 }
 
 
-@media (max-width: 640px) {
-  .faq-item.open .faq-answer {
-    max-height: 1200px;
-  }
-}
 
 
 /* ===== Customer review CTA ===== */
@@ -1284,7 +1265,7 @@ transition:.3s;
 <a href="#services">Services</a>
 <a href="#industries">Industries</a>
 <a href="#why-us">Why us</a>
-<a href="#reviews">Reviews</a><a href="#faq">FAQ</a><a href="#enquiry">Enquiry</a>
+<a href="#reviews">Reviews</a><a href="#enquiry">Enquiry</a>
 <a class="nav-cta" href="https://wa.me/919821778825?text=Hello%20Padmini%20Pest%20Control%2C%20I%20would%20like%20to%20book%20an%20inspection." rel="noopener" target="_blank">
           Contact on WhatsApp
         </a>
@@ -1556,24 +1537,6 @@ transition:.3s;
 </div>
 </div>
 </section>
-<section class="section" id="faq">
-<div class="container">
-<div class="section-head reveal" style="margin-inline:auto;text-align:center">
-<span class="eyebrow">Frequently asked questions</span>
-<h2>Questions before booking?</h2>
-</div>
-<div class="faq-list">
-<div class="faq-item reveal"><button class="faq-question" type="button"><span>Is pest control safe for children and pets?</span><span>+</span></button><div class="faq-answer"><p>Safety depends on the pest, treatment method and product used. Before treatment, we explain any precautions you need to take. Children, pets, food and personal items may need to be kept away from treated areas until the recommended re-entry time has passed.</p></div></div>
-<div class="faq-item reveal"><button class="faq-question" type="button"><span>Do I need to leave my home during the treatment?</span><span>+</span></button><div class="faq-answer"><p>Not always. Some treatments can be carried out while you are at home, while others require people and pets to stay out temporarily. We will tell you what is required for the particular treatment before starting.</p></div></div>
-<div class="faq-item reveal"><button class="faq-question" type="button"><span>How long does a pest-control treatment take?</span><span>+</span></button><div class="faq-answer"><p>It depends on the pest, property size and treatment required. A straightforward residential visit may be relatively quick, while larger properties or more established infestations can take longer. We can give you a better estimate after understanding the problem.</p></div></div>
-<div class="faq-item reveal"><button class="faq-question" type="button"><span>Will one treatment completely get rid of the pests?</span><span>+</span></button><div class="faq-answer"><p>It depends on the pest and how established the infestation is. Some problems can be controlled with one treatment, while termites, bed bugs and heavier infestations may require follow-up visits. We will explain the expected treatment plan rather than promise a one-visit result.</p></div></div>
-<div class="faq-item reveal"><button class="faq-question" type="button"><span>How should I prepare my home before the pest-control team arrives?</span><span>+</span></button><div class="faq-answer"><p>Keep the treatment areas accessible, remove or cover exposed food and utensils, and follow any preparation instructions given when the service is confirmed. For some pests, reducing clutter can also help the technician inspect and treat the affected areas properly.</p></div></div>
-<div class="faq-item reveal"><button class="faq-question" type="button"><span>How soon can I book an inspection or treatment?</span><span>+</span></button><div class="faq-answer"><p>Availability depends on the day's schedule and the service required. Send us your property type, address, pest problem and preferred timing on WhatsApp, and the team can confirm the next suitable inspection or treatment slot.</p></div></div>
-<div class="faq-item reveal"><button class="faq-question" type="button"><span>Do you provide follow-up treatments if the pest problem comes back?</span><span>+</span></button><div class="faq-answer"><p>Follow-up support depends on the treatment and service terms agreed for your property. If the problem persists or returns, contact us with the details and we can assess whether another visit or a different treatment approach is appropriate.</p></div></div>
-<div class="faq-item reveal"><button class="faq-question" type="button"><span>How is the cost of pest control determined?</span><span>+</span></button><div class="faq-answer"><p>The cost depends on factors such as the pest involved, severity of the infestation, property size, treatment method and whether follow-up visits are required. We prefer to understand the problem first so the recommended service and price are appropriate for the property.</p></div></div>
-</div>
-</div>
-</section>
 <style>#enquiry{scroll-margin-top:100px}#enquiry .enquiry-card{max-width:900px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:0 14px 42px rgba(2,6,23,.09);padding:clamp(20px,4vw,40px)}#enquiry .enquiry-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}#enquiry .enquiry-field{display:flex;flex-direction:column;gap:7px;font-weight:650;color:var(--ink);font-size:.95rem;min-width:0}#enquiry .enquiry-field input,#enquiry .enquiry-field select,#enquiry .enquiry-field textarea{font:inherit;font-weight:400;width:100%;min-width:0;border:1px solid #cbd5e1;border-radius:11px;padding:13px 12px;background:#f8fafc;color:var(--ink);min-height:48px}#enquiry .enquiry-field textarea{resize:vertical;min-height:105px}#enquiry input:focus,#enquiry select:focus,#enquiry textarea:focus{outline:2px solid #2f80ff;outline-offset:2px}#enquiry .enquiry-full{grid-column:1/-1}#enquiry .enquiry-actions{display:flex;align-items:center;flex-wrap:wrap;gap:14px;margin-top:24px}#enquiry .enquiry-actions button{cursor:pointer}#enquiry .enquiry-note{font-size:.88rem;color:var(--muted);line-height:1.6;margin:12px 0 0}#enquiry .enquiry-card h2{margin:0 0 9px}#enquiry .enquiry-card .lead{margin:0 0 24px}#enquiry button:disabled{opacity:.55;cursor:not-allowed}@media(max-width:640px){#enquiry .enquiry-grid{grid-template-columns:minmax(0,1fr)}#enquiry .enquiry-actions .btn{width:100%;justify-content:center}}</style><section class="section section-soft" id="enquiry" aria-labelledby="enquiry-title"><div class="container"><aside id="inspection-banner" aria-label="Book a pest inspection" style="max-width:900px;margin:0 auto 24px;overflow:hidden;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 8px 24px rgba(2,6,23,.07)"><div style="position:relative"><img src="/padmini-inspection-banner.webp" width="1200" height="628" loading="lazy" decoding="async" alt="Padmini Pest Control since 1986. Need a pest inspection? Residential and commercial pest management." style="display:block;width:100%;height:auto"><a href="tel:+919821076565" aria-label="Call Padmini Pest Control" style="position:absolute;left:35%;top:58.3%;width:28.4%;height:21.3%;display:flex;align-items:center;justify-content:center;background:#fff;border-radius:5px"><span style="display:inline-block;background:#087a45;color:#fff;border-radius:999px;padding:5% 13%;font-size:clamp(11px,2.5vw,25px);font-weight:850;line-height:1.2;white-space:nowrap">Call now</span></a></div><div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:14px"><a class="btn" href="tel:+919821076565" style="flex:1 1 210px;justify-content:center;background:#071426;color:#fff;text-align:center">Call now</a><a class="btn" href="https://wa.me/919821778825?text=Hello%20Padmini%20Pest%20Control%2C%20I%20would%20like%20to%20book%20a%20pest%20inspection." target="_blank" rel="noopener" style="flex:1 1 210px;justify-content:center;background:#087a45;color:#fff;text-align:center">WhatsApp</a></div></aside><div class="enquiry-card"><span class="eyebrow">SERVICE ENQUIRY</span><h2 id="enquiry-title">Request a Pest Control Service</h2><p class="lead">Fill in your requirements and our team will help you arrange the right treatment.</p><form id="padmini-enquiry" method="post" aria-describedby="enquiry-note"><div class="enquiry-grid"><label class="enquiry-field">Customer name *<input name="customer" autocomplete="name" maxlength="100" required placeholder="Your name"></label><label class="enquiry-field">Mobile number *<input name="mobile" type="tel" inputmode="numeric" autocomplete="tel-national" pattern="[0-9]{10}" maxlength="10" required placeholder="10-digit mobile number" title="Enter a 10-digit mobile number"></label><label class="enquiry-field">Premises type *<select name="premises" required><option value="">Select premises</option><option>Residential</option><option>Commercial</option><option>Housing Society</option></select></label><label class="enquiry-field">Pest problem *<select name="pest" required><option value="">Select a pest</option><option>Cockroach</option><option>Termite</option><option>Rodent</option><option>Bed Bug</option><option>Mosquito</option><option>Ant</option><option>Spider</option><option>General Pest Control</option><option>Other</option></select></label><label class="enquiry-field">Locality *<input name="locality" autocomplete="address-level3" maxlength="100" required placeholder="e.g. Kandivali East"></label><label class="enquiry-field">PIN code *<input name="pin" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{6}" maxlength="6" required placeholder="6-digit PIN code" title="Enter a 6-digit PIN code"></label><label class="enquiry-field">Preferred service date (optional)<input name="date" type="date"></label><label class="enquiry-field">Preferred service time (optional)<input name="time" type="time"></label><label class="enquiry-field enquiry-full">Additional details (optional)<textarea name="details" maxlength="500" placeholder="Tell us what you have noticed or any specific requirements."></textarea></label></div><div class="enquiry-actions"><button id="enquiry-submit" class="btn btn-green" type="submit" disabled>Send Enquiry on WhatsApp <span aria-hidden="true">→</span></button><a class="card-link" href="tel:+919821076565">Call now</a></div><p id="enquiry-note" class="enquiry-note">Required fields are marked *. Your details will open in a prefilled WhatsApp message. Review and send the message in WhatsApp. The appointment is subject to our team's confirmation.</p><noscript><p>Please contact us on <a href="https://wa.me/919821778825">WhatsApp</a> if the form is unavailable.</p></noscript></form></div></div></section><script>(function(){var form=document.getElementById('padmini-enquiry');var submit=document.getElementById('enquiry-submit');if(!form||!submit)return;try{form.elements.date.min=new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Kolkata'});}catch(e){}form.addEventListener('submit',function(e){e.preventDefault();if(!form.reportValidity())return;var d=new FormData(form);function val(k){return String(d.get(k)||'').trim();}var customer=val('customer'),locality=val('locality');if(!customer||!locality){var field=form.elements[!customer?'customer':'locality'];field.setCustomValidity('Please enter this information.');field.reportValidity();return;}var date=val('date');var lines=['Hello PADMINI PEST CONTROL, I would like to enquire about pest control service.','','Name: '+customer,'Mobile: '+val('mobile'),'Premises: '+val('premises'),'Pest problem: '+val('pest'),'Locality: '+locality,'PIN code: '+val('pin'),'Preferred date: '+(date?date.split('-').reverse().join('/'):'Flexible'),'Preferred time (IST): '+(val('time')||'Flexible')];if(val('details'))lines.push('Additional details: '+val('details'));lines.push('','Please confirm a suitable service appointment.');window.location.assign('https://wa.me/919821778825?text='+encodeURIComponent(lines.join(String.fromCharCode(10))));});form.elements.customer.addEventListener('input',function(){this.setCustomValidity('');});form.elements.locality.addEventListener('input',function(){this.setCustomValidity('');});submit.disabled=false;})();</script><section class="section inspection-cta" id="book">
 <div class="container">
 <div class="inspection-cta-card reveal">
@@ -1657,7 +1620,7 @@ transition:.3s;
   <br/>
   <small class="footer-address">96, Vadar Pada Rd Number 2, Kandivali, Hanuman Nagar, Kandivali East, Mumbai, Maharashtra 400101, India</small>
 </div>
-<div class="footer-links"><a href="#services">Services</a><a href="#industries">Industries</a><a href="#faq">FAQ</a><a href="tel:+919821076565">Call now</a></div>
+<div class="footer-links"><a href="#services">Services</a><a href="#industries">Industries</a><a href="tel:+919821076565">Call now</a></div>
 <small>© <span id="year"></span> Padmini Pest Control</small>
 </div>
 </footer>
@@ -1713,17 +1676,6 @@ transition:.3s;
     });
   }
 
-  var faqButtons = document.querySelectorAll(".faq-question");
-  for (var f = 0; f < faqButtons.length; f++) {
-    faqButtons[f].addEventListener("click", function () {
-      var item = this.closest ? this.closest(".faq-item") : this.parentNode;
-      if (!item) return;
-      var wasOpen = item.classList.contains("open");
-      var faqs = document.querySelectorAll(".faq-item");
-      for (var j = 0; j < faqs.length; j++) faqs[j].classList.remove("open");
-      if (!wasOpen) item.classList.add("open");
-    }, false);
-  }
 
   var revealElements = document.querySelectorAll(".reveal");
   var reducedMotion = false;
